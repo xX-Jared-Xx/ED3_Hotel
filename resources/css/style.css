@@ -1,0 +1,119 @@
+/* ==========================================================================
+   Estilos Personalizados - Hotel Villa Primavera (style.css)
+   ========================================================================== */
+
+:root {
+    --hotel-primary: #0b4f6c;
+    --hotel-dark: #083a50;
+    --hotel-gold: #d4a017;
+    --hotel-light-gray: #f8f9fa;
+    --hotel-dark-gray: #212529;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Personalización de colores del hotel sobre Bootstrap */
+.bg-primary {
+    background-color: var(--hotel-primary) !important;
+}
+
+.text-primary {
+    color: var(--hotel-primary) !important;
+}
+
+a {
+    color: var(--hotel-primary);
+}
+
+.btn-primary {
+    background-color: var(--hotel-primary);
+    border-color: var(--hotel-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--hotel-dark);
+    border-color: var(--hotel-dark);
+}
+
+.btn-outline-primary {
+    color: var(--hotel-primary);
+    border-color: var(--hotel-primary);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--hotel-primary);
+    border-color: var(--hotel-primary);
+    color: #ffffff;
+}
+
+/* Logotipo */
+.logo-img {
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.hover-light:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+.hover-warning:hover {
+    color: var(--hotel-gold) !important;
+}
+
+/* Sección Hero */
+.hero-section {
+    background: linear-gradient(135deg, var(--hotel-primary) 0%, #052636 100%);
+    box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0.3) 100%);
+    pointer-events: none;
+}
+
+/* Efectos Hover */
+.hover-lift {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+.hover-primary:hover {
+    color: var(--hotel-primary) !important;
+}
+
+/* Clases Útiles */
+.display-none {
+    display: none !important;
+}
+
+.max-w-700 {
+    max-width: 700px;
+}
+
+h2 {
+    color: var(--hotel-dark);
+}
+
+/* Los títulos dentro del hero deben verse claros */
+.hero-section h2 {
+    color: #ffffff;
+}
