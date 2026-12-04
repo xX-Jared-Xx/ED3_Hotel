@@ -57,6 +57,34 @@ class FrontController{
                 ControllerReservation::getInstance()->delete();
                 break;
 
+            /* Rutas servicios/Service (lectura pública; alta, edición y baja requieren sesión) */
+            case "/servicios/main":
+                ControllerService::getInstance()->main();
+                break;
+            case "/servicios/new":
+                ControllerService::getInstance()->new();
+                break;
+            case "/servicios/edit":
+                ControllerService::getInstance()->edit();
+                break;
+            case "/servicios/delete":
+                ControllerService::getInstance()->delete();
+                break;
+
+            /* Rutas empleados/Employee (sección protegida: requiere sesión) */
+            case "/empleados/main":
+                ControllerEmployee::getInstance()->main();
+                break;
+            case "/empleados/new":
+                ControllerEmployee::getInstance()->new();
+                break;
+            case "/empleados/edit":
+                ControllerEmployee::getInstance()->edit();
+                break;
+            case "/empleados/delete":
+                ControllerEmployee::getInstance()->delete();
+                break;
+
             /* Rutas usuarios/User (sección protegida salvo login/logout) */
             case "/user/main":
                 ControllerUser::getInstance()->main();

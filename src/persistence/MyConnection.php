@@ -16,9 +16,9 @@ class MyConnection{
         return self::$instance;
     }
     private function __construct(
-        string $host = "localhost",
-        string $user = "root",
-        string $password = "",
+        string $host = "10.96.103.239",
+        string $user = "Jared",
+        string $password = "1234567890",
         string $database = "hotel_db",
         int $port = 3306
     ){

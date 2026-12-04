@@ -49,6 +49,9 @@ proyectoHotel/
 | `/habitaciones/main` | Catálogo de habitaciones | Público |
 | `/habitaciones/new\|edit\|delete` | CRUD de habitaciones | Con sesión |
 | `/reservaciones/main\|new\|edit\|delete` | CRUD de reservaciones | Con sesión |
+| `/servicios/main` | Catálogo de servicios del hotel | Público |
+| `/servicios/new\|edit\|delete` | CRUD de servicios | Con sesión |
+| `/empleados/main\|new\|edit\|delete` | CRUD de empleados | Con sesión |
 | `/user/main\|new\|edit\|delete` | CRUD de usuarios | Con sesión |
 | `/user/login`, `/user/logout` | Autenticación | Público |
 

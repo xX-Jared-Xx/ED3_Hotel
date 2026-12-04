@@ -16,18 +16,24 @@ require_once(__DIR__ . "/persistence/MyConnection.php");
 require_once(__DIR__ . "/persistence/entity/Room.php");
 require_once(__DIR__ . "/persistence/entity/Reservation.php");
 require_once(__DIR__ . "/persistence/entity/User.php");
+require_once(__DIR__ . "/persistence/entity/Service.php");
+require_once(__DIR__ . "/persistence/entity/Employee.php");
 
 /* Cargando repositorios */
 require_once(__DIR__ . "/persistence/repository/Repository.php");
 require_once(__DIR__ . "/persistence/repository/RepositoryRoom.php");
 require_once(__DIR__ . "/persistence/repository/RepositoryReservation.php");
 require_once(__DIR__ . "/persistence/repository/RepositoryUser.php");
+require_once(__DIR__ . "/persistence/repository/RepositoryService.php");
+require_once(__DIR__ . "/persistence/repository/RepositoryEmployee.php");
 
 /* Cargando controladores */
 require_once(__DIR__ . "/controller/Controller.php");
 require_once(__DIR__ . "/controller/ControllerRoom.php");
 require_once(__DIR__ . "/controller/ControllerReservation.php");
 require_once(__DIR__ . "/controller/ControllerUser.php");
+require_once(__DIR__ . "/controller/ControllerService.php");
+require_once(__DIR__ . "/controller/ControllerEmployee.php");
 
 /*
 El segundo objetivo de este archivo es crear las instancias de las clases que vamos a
